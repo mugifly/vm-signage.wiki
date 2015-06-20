@@ -7,11 +7,18 @@
 ### 1. Raspbianのインストール
 SDカード(またはmicroSDカード)へRaspbianをインストールします。
 
-次にRaspberry PiにSDカードを挿入し、Raspbian上で初期設定やChromiumのインストールなど必要な作業を行ってください。
-またログディレクトリなどはtmpfsにしておくと、SDカードの寿命を長くできると思います。
+次にRaspberry PiにSDカードを挿入し、Raspbian上で必要な作業を行ってください。
+
+推奨する設定は以下のとおりです。
+
+* raspi-configによる初期設定
+* 自動ログインの設定
+* スクリーンセーバおよび画面スリープの無効化 ([参照](https://github.com/mugifly/vm-signage/blob/master/README.md#how-to-disable-sleeping-of-the-hdmi-display))
+* マウスカーソルの非表示化
+* ログディレクトリのtmpfs化 - SDカードを長寿命化できます。
 
 ### 2. vm-signageのインストール
-Raspbian上でvm-signageをインストールします。
+[README](https://github.com/mugifly/vm-signage/blob/master/README.md)に沿って、Raspbian上でvm-signageをインストールします。
 
 ### 3. パーティションの縮小
 RaspbianをシャットダウンしてRaspberry PiからSDカードを取り外します。
